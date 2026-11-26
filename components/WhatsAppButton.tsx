@@ -40,21 +40,14 @@ export function WhatsAppButton({ whatsapp, title, status, sellerName }: Props) {
   return (
     <div className="space-y-3">
       <Button
-        asChild
+        render={<a href={url} target="_blank" rel="noopener noreferrer" />}
         size="lg"
-        className="group h-14  w-full rounded-full bg-[#20BD5A] text-sm font-semibold text-white shadow-none transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#20BD5A]/50  sm:text-base"
+        className="group h-14 w-full rounded-full bg-[#20BD5A] text-sm font-semibold text-white shadow-none transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#20BD5A]/50 sm:text-base"
       >
-        <a
-          href={url}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="flex items-center justify-center gap-3"
-        >
-          <FaWhatsapp />
-          {status === "reservado"
-            ? "Consultar si se libera"
-            : "Quiero este producto"}
-        </a>
+        <FaWhatsapp />
+        {status === "reservado"
+          ? "Consultar si se libera"
+          : "Quiero este producto"}
       </Button>
 
       <p className="text-center text-xs leading-relaxed text-[#79716a]">

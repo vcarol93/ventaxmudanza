@@ -64,10 +64,10 @@ export default async function AdminPage() {
 
           <div className="flex flex-col gap-3 sm:min-w-45">
             <Button
-              asChild
+              render={<Link href="/admin/nuevo" />}
               className="group h-12 rounded-full bg-accent px-5 text-sm font-semibold text-white shadow-none hover:bg-destructive"
             >
-              <Link href="/admin/nuevo">+ Nuevo producto</Link>
+              + Nuevo producto
             </Button>
 
             <form action={logout}>
@@ -152,7 +152,7 @@ export default async function AdminPage() {
               TU INVENTARIO
             </p>
 
-            <h2 className="font-display text-3xl font-semibold tracking-[-0.05em] text-primary sm:text-4xl">
+            <h2 className="font-display text-3xl font-semibold tracking-tighter text-primary sm:text-4xl">
               Tus productos<span className="text-[#d96845]">.</span>
             </h2>
 
@@ -180,10 +180,10 @@ export default async function AdminPage() {
             </p>
 
             <Button
-              asChild
+              render={<Link href="/admin/nuevo" />}
               className="mt-7 h-11 rounded-full bg-primary px-6 text-white shadow-none hover:bg-[#354f6d]"
             >
-              <Link href="/admin/nuevo">Cargar primer producto</Link>
+              Cargar primer producto
             </Button>
           </div>
         ) : (
@@ -242,12 +242,12 @@ export default async function AdminPage() {
                         ))}
 
                       <Button
-                        asChild
+                        render={<Link href={`/admin/editar/${p.id}`} />}
                         variant="outline"
                         size="sm"
                         className="h-9 rounded-full border-primary bg-accent px-4 text-xs font-semibold text-white shadow-none hover:bg-destructive hover:text-white"
                       >
-                        <Link href={`/admin/editar/${p.id}`}>Editar</Link>
+                        Editar
                       </Button>
 
                       <form action={deleteProduct}>
