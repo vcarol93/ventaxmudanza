@@ -63,9 +63,16 @@ export default async function AdminPage() {
           </div>
 
           <div className="flex flex-col gap-3 sm:min-w-45">
-            <Button
+            {/* <Button
               render={<Link href="/admin/nuevo" />}
               className="group h-12 rounded-full bg-accent px-5 text-sm font-semibold text-white shadow-none hover:bg-destructive"
+            >
+              + Nuevo producto
+            </Button> */}
+            <Button
+              nativeButton={false}
+              render={<Link href="/admin/nuevo" />}
+              className="group h-12 rounded-full bg-accent px-5 text-sm font-semibold text-white shadow-none hover:bg-transparent hover:text-accent hover:ring-1 hover:ring-accent  "
             >
               + Nuevo producto
             </Button>
@@ -74,7 +81,7 @@ export default async function AdminPage() {
               <Button
                 type="submit"
                 variant="outline"
-                className="h-11 w-full rounded-full border-[#dfd2c1] bg-white/60 px-5 text-sm font-semibold text-[#79716a] shadow-none hover:border-primary hover:bg-white hover:text-primary"
+                className="h-11 w-full cursor-pointer rounded-full border-[#dfd2c1] bg-white/60 px-5 text-sm font-semibold text-[#79716a] shadow-none hover:border-primary hover:bg-white hover:text-primary"
               >
                 Cerrar sesión
               </Button>
@@ -179,7 +186,14 @@ export default async function AdminPage() {
               puedas administrarlo.
             </p>
 
+            {/* <Button
+              render={<Link href="/admin/nuevo" />}
+              className="mt-7 h-11 rounded-full bg-primary px-6 text-white shadow-none hover:bg-[#354f6d]"
+            >
+              Cargar primer producto
+            </Button> */}
             <Button
+              nativeButton={false}
               render={<Link href="/admin/nuevo" />}
               className="mt-7 h-11 rounded-full bg-primary px-6 text-white shadow-none hover:bg-[#354f6d]"
             >
@@ -241,11 +255,20 @@ export default async function AdminPage() {
                           </form>
                         ))}
 
-                      <Button
+                      {/* <Button
                         render={<Link href={`/admin/editar/${p.id}`} />}
                         variant="outline"
                         size="sm"
                         className="h-9 rounded-full border-primary bg-accent px-4 text-xs font-semibold text-white shadow-none hover:bg-destructive hover:text-white"
+                      >
+                        Editar
+                      </Button> */}
+                      <Button
+                        nativeButton={false}
+                        render={<Link href={`/admin/editar/${p.id}`} />}
+                        variant="outline"
+                        size="sm"
+                        className="h-9 rounded-full border-ring bg-accent px-4 text-xs font-semibold text-white shadow-none hover:bg-transparent hover:text-ring"
                       >
                         Editar
                       </Button>
