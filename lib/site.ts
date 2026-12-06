@@ -12,7 +12,7 @@ export const SITE = {
     { icon: "📦", text: "Retiro por Microcentro, CABA" },
     {
       icon: "💵",
-      text: "Efectivo o Mercado Pago, Tarjeta",
+      text: "Efectivo o Transferencia, Tarjeta",
     },
   ],
   instagram: {
