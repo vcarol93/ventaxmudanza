@@ -30,7 +30,7 @@ export const metadata: Metadata = {
 
   title: {
     default:
-      "Se vende por mudanza | Muebles, electrodomésticos y artículos usados",
+      "Se vende por mudanza | Muebles, electrodomésticos y artículos usados en CABA",
     template: "%s | Se vende por mudanza",
   },
 
